@@ -60,6 +60,8 @@ EXAMPLE_MAP=(
   'udp-dns-client:io.netty.example.dns.udp.DnsClient'
   'tcp-dns-client:io.netty.example.dns.tcp.TcpDnsClient'
   'dot-dns-client:io.netty.example.dns.dot.DoTClient'
+  'rpc-server:io.netty.example.rpc.TestRpcServer'
+  'rpc-client:io.netty.example.rpc.TestRpcClient'
 )
 
 EXAMPLE=''
@@ -117,4 +119,4 @@ fi
 
 cd "`dirname "$0"`"/example
 echo "[INFO] Running: $EXAMPLE ($EXAMPLE_CLASS $EXAMPLE_ARGS)"
-exec mvn -q -nsu compile exec:exec -Dcheckstyle.skip=true -Dforbiddenapis.skip=true -DargLine.example="$EXAMPLE_ARGS" -DexampleClass="$EXAMPLE_CLASS"
+exec ../mvnw -q -nsu compile exec:exec -Dcheckstyle.skip=true -Dforbiddenapis.skip=true -DargLine.example="$EXAMPLE_ARGS" -DexampleClass="$EXAMPLE_CLASS"

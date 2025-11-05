@@ -22,6 +22,7 @@
     <groupId>io.netty</groupId>
     <artifactId>netty-parent</artifactId>
     <version>4.2.8.Final-SNAPSHOT</version>
+    <relativePath>../pom.xml</relativePath>
   </parent>
 
   <artifactId>netty-example</artifactId>
@@ -99,6 +100,11 @@
       <groupId>${project.groupId}</groupId>
       <artifactId>netty-codec-redis</artifactId>
       <version>${project.version}</version>
+    </dependency>
+    <dependency>
+      <groupId>org.apache.thrift</groupId>
+      <artifactId>libthrift</artifactId>
+      <version>0.16.0</version>
     </dependency>
     <dependency>
       <groupId>${project.groupId}</groupId>
